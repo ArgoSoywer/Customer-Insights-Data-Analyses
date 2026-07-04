@@ -1,6 +1,6 @@
 # Overview 
 
-This project involves a comprehensive data analytics process, from data wrangling 🧹, through exploratory data analysis and visualization 📈, to creating an interactive dashboard using the Streamlit package 📊.
+This project involves a comprehensive data analytics process, from data wrangling, through exploratory data analysis and visualization, to creating an interactive dashboard using the Streamlit package.
 
 
 ### Data Wrangling 
